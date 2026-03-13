@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Pipeline outputs (exclude PII mapping from git)
+output/pii_mapping.csv
+output/pipeline.log
+
+# Keep other output files for reference
+!output/quality_report.json
+!output/transform_summary.json
+!output/pipeline_manifest.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db

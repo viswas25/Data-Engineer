@@ -1,0 +1,16 @@
+{
+  "input_file": "Sample_Data_Ingestion.csv",
+  "rows_ingested": 200,
+  "rows_transformed": 200,
+  "quality_issues": 0,
+  "quality_warnings": 0,
+  "anomalies_detected": 0,
+  "elapsed_seconds": 1.11,
+  "outputs": {
+    "clean_csv": "output/server_logs_clean.csv",
+    "transformed_csv": "output/server_logs_transformed.csv",
+    "quality_report": "output/quality_report.json",
+    "transform_summary": "output/transform_summary.json",
+    "pipeline_log": "output/pipeline.log"
+  }
+}

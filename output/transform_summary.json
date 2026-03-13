@@ -1,0 +1,16 @@
+{
+  "total_records": 200,
+  "servers": 200,
+  "date_range": [
+    "2025-01-15 01:43:00",
+    "2025-03-15 13:50:00"
+  ],
+  "alert_distribution": {
+    "Critical": 152,
+    "Warning": 44,
+    "Normal": 4
+  },
+  "avg_health_score": 42.23,
+  "avg_availability_pct": 85.88,
+  "critical_servers": 152
+}

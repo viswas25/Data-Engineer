@@ -1,0 +1,17 @@
+# Core data pipeline
+pandas>=1.5.0
+numpy>=1.23.0
+pyarrow>=12.0.0  # Parquet support for ADLS
+
+# Azure SDKs
+azure-storage-file-datalake>=12.12.0
+azure-identity>=1.13.0
+sqlalchemy>=2.0.0
+pyodbc>=4.0.39
+
+# Dashboard
+streamlit>=1.28.0
+plotly>=5.17.0
+
+# Utilities
+python-dotenv>=1.0.0
